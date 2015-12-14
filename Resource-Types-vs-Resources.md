@@ -37,3 +37,7 @@ So we are trying an experiment: adding a flag to Resource Types called "substitu
 So if a Resource Type is not substitutable, each of its resources will be marked with the order for which they were created, and only those resources will appear to be selected for use in the next process in the chain. In other words, non-substitutable resources will be usable in one and only one order flow. (This logic may be too restrictive, but that will be part of the experiment.)
 
 This experiment may also be useful in other networks. We'll see how it works for GT and report back here.
+
+
+----------------------
+(Open page on Resource types and Resources on OVN wiki)[http://valuenetwork.referata.com/wiki/Resource_type]
