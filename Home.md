@@ -1,6 +1,14 @@
 This is a possible implementation of _value network accounting_. 
 Value network accounting is being developed in collaboration with [SENSORICA] (http://www.sensorica.co/), which is one possible implementation of the [Open Value Network model] (http://valuenetwork.referata.com/wiki/Main_Page).
 
+See also the [OVN wiki](http://valuenetwork.referata.com/wiki/Main_Page), where SENSORICA and other organizations that use the NRP-VAS document their experience. 
+
+Join the conversation on [gitter](https://gitter.im/Sensorica/valuenetwork), or on the [OVNi mailing list](https://groups.google.com/forum/#!forum/ovnsinfrastructure)
+
+Connect with others who are enthusiastic about NRP-VAS at www.ovn.space 
+
+NOTE: if you do work on the NRP-VAS you can log yout time in [this process](http://nrp.sensorica.co/accounting/process/888/) (in SENSORICA's NRP). The promisse is that when the SENSORICA OVN will generate a surplus it will be distributed to those who contribute to infrastructure development. 
+
 # Main sections
 
 [Concepts] (https://github.com/valnet/valuenetwork/wiki/Concepts)
