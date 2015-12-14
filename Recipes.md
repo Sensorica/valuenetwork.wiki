@@ -13,3 +13,6 @@ For example:
 Recipes can also extend into other networks and organizations to provide a structure for whole supply chains.
 
 For planning, a [dependent demand explosion algorithm](http://hillside.net/plop/plop97/Proceedings/haugen.pdf) reads the recipe and creates production schedules with material, labor and equipment requirements.
+
+
+[Recipes page on OVN wiki](http://valuenetwork.referata.com/wiki/Recipe)
