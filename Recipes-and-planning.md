@@ -27,3 +27,6 @@ If we can get that to happen, then people will find on their My Work page new ta
 That framework is also suitable for the kind of notification-based interactions that smart phones live on.
 
 And the recipes become part of the community's documented knowledge of how to do things.
+
+
+See [See how SENSORICA is using this](http://valuenetwork.referata.com/wiki/Planning). 
