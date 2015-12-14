@@ -40,4 +40,4 @@ This experiment may also be useful in other networks. We'll see how it works for
 
 
 ----------------------
-(Open page on Resource types and Resources on OVN wiki)[http://valuenetwork.referata.com/wiki/Resource_type]
+[Open page on Resource types and Resources on OVN wiki](http://valuenetwork.referata.com/wiki/Resource_type)
