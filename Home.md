@@ -7,7 +7,7 @@ Join the conversation on [gitter](https://gitter.im/Sensorica/valuenetwork), or 
 
 Connect with others who are enthusiastic about NRP-VAS at www.ovn.space 
 
-**NOTE: if you do work on the NRP-VAS you can log your time in [this process](http://nrp.sensorica.co/accounting/process/888/) (in SENSORICA's NRP). **The promisse is that when the SENSORICA OVN will generate a surplus it will be distributed to those who contribute to infrastructure development. 
+**NOTE: if you do work on the NRP-VAS you can log your time in [this process](http://nrp.sensorica.co/accounting/process/888/) (in SENSORICA's NRP).** The promisse is that when the SENSORICA OVN will generate a surplus it will be distributed to those who contribute to infrastructure development. 
 
 # Main sections
 
