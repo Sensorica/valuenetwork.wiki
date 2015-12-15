@@ -1,3 +1,5 @@
+This sentence is a test to see if it will appear on the upstream wiki.
+
 This is a possible implementation of _value network accounting_. 
 Value network accounting is being developed in collaboration with [SENSORICA] (http://www.sensorica.co/), which is one possible implementation of the [Open Value Network model] (http://valuenetwork.referata.com/wiki/Main_Page).
 
