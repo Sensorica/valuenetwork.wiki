@@ -20,7 +20,7 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person doing work on a project deliverable, I want to be able to commit to a planned task so that everybody knows I plan on doing that.
 
-### Coordination
+### Coordinating the Project Work
 
 * As a person doing work on a project deliverable, I want to be able to invite others (perhaps with certain skills) to help me with the work, so that it can get done faster and/or better.
 
