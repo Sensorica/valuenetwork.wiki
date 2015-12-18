@@ -16,7 +16,7 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person participating in a project, I want to be able to peer evaluate our work and make sure no one is cheating or has made a mistake, so that it is fair for everyone and the network maintains its principles.
 
-* As a person doing work on a project deliverable, I want to be able to choose if my work is to be part of a value equation distribution or not, in case my work is paid by other funding.
+* As a person doing work on a project deliverable, I want to be able to choose if my work is to be part of a value equation distribution or not (in case my work is paid by other funding), so that all the work is recorded accurately so that we can best understand the work it takes for our deliverables.
 
 * As a person doing work on a project deliverable, I want to be able to commit to a planned task so that everybody knows I plan on doing that.
 
