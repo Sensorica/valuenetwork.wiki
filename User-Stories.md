@@ -4,6 +4,10 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 ### Person - Projects - Logging Work
 
+* As a person doing work on more than one process and/or project, I want to be able to easily find where to log my work, so that I don't waste time looking where to log.
+
+* As a person doing work on more than one process and/or project, I want to quickly see an overview of everywhere I am involved, so I can plan my time and efforts accordingly. 
+
 * As a person doing non-process work ("overhead" work), I want to be able to very easily log that work, so that I can eventually share in rewards coming in to the network.
 
 * As a person doing work on a project deliverable, I want to easily log my work, so that I don't have to spend extra time on that when I can be doing "real work", so that I can earn rewards when the project makes income.
