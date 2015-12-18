@@ -30,7 +30,7 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person doing work on a project deliverable, I want to be able to discuss aspects of the plan and people's commitments, so that it isn't just first-come-first-served and that we can make better decisions about who does what work as a group.
 
-### Person - Projects - Logging Financial and Material contributions
+### Person - Projects - Logging Financial and Material Transfers
 
 * As a person making a purchase or a financial or material contribution, I want to easily log that contribution, so that I can earn rewards when the project has income.
 
