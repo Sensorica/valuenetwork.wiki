@@ -2,26 +2,41 @@
 
 This is a collection of user stories created to provide input to the UI/UX redesign efforts of NRP.  This effort is being done as a [project within Sensorica](http://nrp.sensorica.co/accounting/agent/336/).  
 
-## Person - Projects - Logging Work
+### Person - Projects - Logging Work
 
-* As a person doing non-process work ("overhead" work), I want to be able to very easily log my work, so that I can eventually share in rewards coming in to the network.
+* As a person doing non-process work ("overhead" work), I want to be able to very easily log that work, so that I can eventually share in rewards coming in to the network.
 
 * As a person doing work on a project deliverable, I want to easily log my work, so that I don't have to spend extra time on that when I can be doing "real work", so that I can earn rewards when the project makes income.
 
-* As a person doing work, I want to log my work in the context of the project's plan, so I don't have to enter everything about what I am doing, rather just log against the plan.
+* As a person doing work on a project deliverable, I want to log my work in the context of the project's plan, so I don't have to enter everything about what I am doing, rather just log against the plan.
 
-* As a person doing work, I want others to log their inputs that involve my work (usage, consumption, and citations), so that the resource flows are created properly, so that I can also share in income from their work which my efforts helped.
+* As a person doing work on a project deliverable, I want others to log their inputs that involve my work (usage, consumption, and citations), so that the resource flows are created properly, so that I can also share in income from their work which my efforts helped.
 
-* As a person doing work, I want to be able to find the inputs I use easily and for that information to be accurate, so that all the resource flows are created properly, so that everyone receives compensation for their contributions fairly.
+* As a person doing work on a project deliverable, I want to be able to find the inputs I use easily and for that information to be accurate, so that all the resource flows are created properly, so that everyone receives compensation for their contributions fairly.
 
 * As a person participating in a project, I want to be able to peer evaluate our work and make sure no one is cheating or has made a mistake, so that it is fair for everyone and the network maintains its principles.
 
+* As a person doing work on a project deliverable, I want to be able to choose if my work is to be part of a value equation distribution or not, in case my work is paid by other funding.
 
-## Person - Projects - Logging Transfers
+* As a person doing work on a project deliverable, I want to be able to commit to a planned task so that everybody knows I plan on doing that.
+
+### Coordination
+
+* As a person doing work on a project deliverable, I want to be able to invite others (perhaps with certain skills) to help me with the work, so that it can get done faster and/or better.
+
+* As a person doing work on a project deliverable, I want to be able to add to the plan, so that my ideas help make the plan more accurate and useful.
+
+* As a member of the network, I want to be notified of (and/or be able to easily see) what work is going on, so that I can choose to participate if I like.
+
+* As a person doing work on a project deliverable, I want to be able to discuss aspects of the plan and people's commitments, so that it isn't just first-come-first-served and that we can make better decisions about who does what work as a group.
+
+### Person - Projects - Logging Financial and Material contributions
 
 * As a person making a purchase or a financial or material contribution, I want to easily log that contribution, so that I can earn rewards when the project has income.
 
-## Distributions
+* As a person working on a project, I want all the purchased resources to be logged (whether they were contributions or not), so that I can use or consume them in a process I am working on.
+
+### Distributions
 
 * As a project team, we want to be able to distribute income in any way we choose, so that we can democratically decide this based on our needs and wishes.
 
@@ -29,7 +44,7 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person who received a distribution(s), I want to get a payout for myself easily, so that I can get the income I need.
 
-## Other 
+### Other 
 
 * As an affiliate of the network, I want to be able to see in one place what is relevant to me, so that I don't have to look around in the software.
 
