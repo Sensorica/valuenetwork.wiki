@@ -34,7 +34,7 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person making a purchase or a financial or material contribution, I want to easily log that contribution, so that I can earn rewards when the project has income.
 
-* As a person working on a project, I want all the purchased resources to be logged (whether they were contributions or not), so that I can use or consume them in a process I am working on.
+* As a person working on a project, I want all the purchased resources to be logged in a very timely manner (whether they were contributions or not), so that I can use or consume them in a process I am working on.
 
 ### Distributions
 
