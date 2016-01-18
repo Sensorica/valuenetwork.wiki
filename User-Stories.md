@@ -22,9 +22,9 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person doing work on a project deliverable, I want to be able to choose if my work is to be part of a value equation distribution or not (in case my work is paid by other funding), so that all the work is recorded accurately so that we can best understand the work it takes for our deliverables.
 
-* As a person doing work on a project deliverable, I want to be able to commit to a planned task so that everybody knows I plan on doing that.
-
 ### Coordinating the Project Work
+
+* As a person doing work on a project deliverable, I want to be able to commit to a planned task so that everybody knows I plan on doing that.
 
 * As a person doing work on a project deliverable, I want to be able to invite others (perhaps with certain skills) to help me with the work, so that it can get done faster and/or better.
 
