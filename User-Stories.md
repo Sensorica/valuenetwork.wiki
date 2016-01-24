@@ -34,6 +34,10 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person doing work on a project deliverable, I want to be able to discuss aspects of the plan and people's commitments, so that it isn't just first-come-first-served and that we can make better decisions about who does what work as a group.
 
+* As a project team or as a team coordinator or responsible person, we want to get an overview of the current work in our project, so that we can easily see the status and any potential problems.
+
+* As a web browser who is potentially interested in joining a project, I want to be able to quickly grasp the who, what, when, where, why, and status of a project. I need to have a clear call-to-action with concise instructions to know how to quickly join, participate, and communicate within a project. 
+
 ### Person - Projects - Logging Financial and Material Transfers
 
 * As a person making a purchase or a financial or material contribution, I want to easily log that contribution, so that I can earn rewards when the project has income.
@@ -52,17 +56,12 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As an affiliate of the network, I want to be able to see in one place what is relevant to me, so that I don't have to look around in the software.
 
-* As a project team or as a team coordinator or responsible person, we want to get an overview of the current work in our project, so that we can easily see the status and any potential problems.
-
 * As a planner, I want to be able to create work plans from recipes that are already set up to reflect the type of work I want to happen, so that it is really easy to create plans.
 
 * As a planner, I want to be able to create work plans one-off in any way I see fit, so that planning does not have to follow pre-set patterns.
-
-* As a newcomer to the network, I want to be able to see where I might plug in to the existing efforts (for example, what projects are active, who is doing what work, what is needed), so that I can contribute where it is important.
 
 * As a person working in an exchange firm, I want to be able to create orders and sales information for everything I sell that was made in the context of the network, so that the work to create the products/services happens to fulfil the order, and the complete flow is created correctly.
 
 * As a person working in an exchange firm, I want to be able to distribute the income easily, so that the money will flow correctly into the network with a portion going to the exchange firm.
 
 * As a customer or client, I want to have clear visibility into the work being done for me, so that I can understand what my money (or other reciprocal resource) is going towards.
-
