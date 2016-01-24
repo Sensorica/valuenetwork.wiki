@@ -52,6 +52,24 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a person who received a distribution(s), I want to get a payout for myself easily, so that I can get the income I need.
 
+### Role system [see wiki page](http://valuenetwork.referata.com/wiki/Role_system)
+
+* As an affiliate of the network, I want to be able to see different types of roles that I can subscribe to, in projects or in support activities. 
+
+* As an affiliate of the network, I want to be able to see what roles other affiliates play.
+
+* As an affiliate of the network, I want to be able to understand what others expect from me if I commit to a role, in a project or in a support activity. 
+
+* As an affiliate of the network, I want to be able to see what roles other affiliates play.
+
+* As an affiliate of the network, I want to be able to see a role map for the entire OVN. 
+
+* As an affiliate of the network, I want to be able to use roles in [value equations](http://valuenetwork.referata.com/wiki/The_Value_Equation) and [governance equations](http://valuenetwork.referata.com/wiki/Governance_equation).
+
+* As an affiliate of the network, I want to be able to evaluate how well someone performs in a role, and allow others to do the same, and compile that input as a dimension of reputation. 
+
+Roles should be emergent, see more on the wiki, link above. 
+
 ### Other 
 
 * As an affiliate of the network, I want to be able to see in one place what is relevant to me, so that I don't have to look around in the software.
