@@ -36,7 +36,7 @@ This is a collection of user stories created to provide input to the UI/UX redes
 
 * As a project team or as a team coordinator or responsible person, we want to get an overview of the current work in our project, so that we can easily see the status and any potential problems.
 
-* As a web browser who is potentially interested in joining a project, I want to be able to quickly grasp the who, what, when, where, why, and status of a project. I need to have a clear call-to-action with concise instructions to know how to quickly join, participate, and communicate within a project. 
+* As a web browser who is potentially interested in joining a project, I want to be able to quickly grasp the who, what, when, where, why, and status of a project. I need to have a clear call-to-action with concise instructions to know how to quickly join, participate, and communicate within the project. 
 
 ### Person - Projects - Logging Financial and Material Transfers
 
