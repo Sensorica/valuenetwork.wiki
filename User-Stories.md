@@ -1,6 +1,8 @@
 # User Stories
 
-This is a collection of user stories created to provide input to the UI/UX redesign efforts of NRP.  This effort is being done as a [project within Sensorica](http://nrp.sensorica.co/accounting/agent/336/).  
+This is a collection of user stories created to provide input to the UI/UX redesign efforts of NRP.  This effort is being done as a [project within Sensorica](http://nrp.sensorica.co/accounting/agent/336/).
+
+Reference catalog of [functionality in the current NRP](https://docs.google.com/document/d/1TAyk4AzwUUCmZrVtESlu6lDAsh6RhYVcnvDy8tORQls/edit).
 
 ### Person - Projects - Logging Work
 
